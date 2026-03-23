@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lightpanda-browser",
+  "description": "Headless browser automation using agent-browser with Lightpanda as the preferred engine",
+  "owner": {
+    "name": "Ali Alfredji",
+    "email": "ali@laibyte.io"
+  },
+  "metadata": {
+    "description": "Lightpanda-first browser automation skill. Wraps agent-browser with Lightpanda engine for 11x faster, 9x less memory headless browsing. Handles install detection for agent-browser and Lightpanda, engine selection logic, Chrome fallback for unsupported features, and context-efficient extraction patterns.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "lightpanda-browser",
+      "description": "Headless browser automation with Lightpanda as the preferred engine. Faster and lighter than Chrome for scraping, page fetching, form automation, and web interaction. Falls back to Chrome when needed.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/lightpanda-browser"],
+      "category": "development"
+    }
+  ]
+}
